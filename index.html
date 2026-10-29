@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slimmuh · UGC for car-care &amp; automotive brands</title>
+<meta name="description" content="Cinematic UGC ads for car-care and automotive brands. 4.75M+ views, 87% average viewed, hooks tested like an ad buyer.">
+<meta property="og:title" content="Slimmuh · UGC for car-care & automotive brands">
+<meta property="og:description" content="Cinematic UGC ads people actually watch to the end. 4.75M+ views, hooks tested like an ad buyer.">
+<meta property="og:image" content="https://typeslimmuh.github.io/hero.jpg">
+<meta property="og:url" content="https://typeslimmuh.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0c0d0f;
+    --panel: #15171a;
+    --panel-2: #1c1f23;
+    --line: #2a2e33;
+    --text: #f2f3f5;
+    --muted: #a3a9b1;
+    --silver: #c9ced4;
+    --red: #e0262f;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 56px 0; }
+  h2 { font-size: clamp(26px, 5vw, 36px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .kicker { color: var(--red); font-weight: 700; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 10px; }
+  .lead { color: var(--muted); margin: 0 0 28px; max-width: 640px; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(12,13,15,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  nav .brand { font-weight: 800; letter-spacing: -0.02em; text-decoration: none; }
+  nav .links { display: flex; gap: 18px; align-items: center; font-size: 15px; }
+  nav .links a { text-decoration: none; color: var(--muted); }
+  nav .links a.btn-sm { color: #fff; background: var(--red); padding: 7px 14px; border-radius: 999px; font-weight: 600; }
+  @media (max-width: 640px) { nav .links a:not(.btn-sm) { display: none; } }
+
+  /* Hero */
+  .hero { padding: 40px 0 24px; }
+  .hero .grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
+  .hero h1 { font-size: clamp(40px, 9vw, 72px); line-height: 1; margin: 0 0 16px; letter-spacing: -0.04em; font-weight: 800; }
+  .hero h1 span { background: linear-gradient(180deg, #ffffff, #9aa1a9); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .tag { font-size: clamp(20px, 3.4vw, 26px); font-weight: 600; line-height: 1.3; margin: 0 0 14px; }
+  .hero .sub { color: var(--muted); margin: 0 0 26px; max-width: 520px; }
+  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; text-decoration: none; font-weight: 700; padding: 14px 22px; border-radius: 999px; font-size: 16px; }
+  .btn.primary { background: var(--red); color: #fff; }
+  .btn.ghost { border: 1px solid var(--line); color: var(--text); }
+  .hero .photo { border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 5; border: 1px solid var(--line); }
+  .hero .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 70%; display: block; }
+  @media (max-width: 820px) {
+    .hero .grid { grid-template-columns: 1fr; gap: 28px; }
+    .hero .photo { order: -1; aspect-ratio: 4 / 3; }
+  }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 18px; }
+  .stat b { display: block; font-size: clamp(28px, 5vw, 40px); line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  @media (max-width: 720px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+  /* Case studies */
+  .case { display: grid; grid-template-columns: 1fr 300px; gap: 32px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 28px; margin-bottom: 18px; }
+  .case .big { font-size: clamp(52px, 11vw, 88px); font-weight: 800; line-height: 0.95; letter-spacing: -0.05em; color: var(--red); margin: 0 0 6px; }
+  .case h3 { font-size: 22px; margin: 0 0 10px; line-height: 1.25; }
+  .case p { color: var(--muted); margin: 0 0 14px; }
+  .case ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .case li { background: var(--panel-2); border-radius: 12px; padding: 10px 14px; font-size: 15px; }
+  .case li strong { color: var(--text); }
+  @media (max-width: 760px) { .case { grid-template-columns: 1fr; padding: 22px 18px; } .case .video { max-width: 320px; margin: 0 auto; width: 100%; } }
+
+  /* Video frames */
+  .video { position: relative; width: 100%; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: #000; border: 1px solid var(--line); }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+  /* Work grid */
+  .work { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .work figure { margin: 0; }
+  .work figcaption { margin-top: 10px; }
+  .work figcaption b { display: block; font-size: 16px; line-height: 1.3; }
+  .work figcaption span { color: var(--muted); font-size: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .tags i { font-style: normal; font-size: 12px; font-weight: 600; color: var(--silver); border: 1px solid var(--line); padding: 3px 9px; border-radius: 999px; }
+  @media (max-width: 860px) { .work { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .work { grid-template-columns: 1fr; } .work figure { max-width: 340px; margin: 0 auto; width: 100%; } }
+
+  /* Services + audience */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 24px; padding: 26px; }
+  .card h3 { margin: 0 0 14px; font-size: 20px; }
+  .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .list li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; }
+  .list li::before { content: ""; width: 8px; height: 8px; background: var(--red); border-radius: 50%; margin: 9px 0 0 6px; }
+  .list li span { color: var(--muted); display: block; font-size: 15px; }
+  .aud { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+  .aud div { background: var(--panel-2); border-radius: 14px; padding: 14px; }
+  .aud b { font-size: 26px; display: block; letter-spacing: -0.02em; }
+  .aud span { color: var(--muted); font-size: 14px; }
+  .note { color: var(--muted); font-size: 13px; margin: 14px 0 0; }
+  @media (max-width: 760px) { .two { grid-template-columns: 1fr; } .card { padding: 22px 18px; } }
+
+  /* Contact */
+  .contact { text-align: center; background: linear-gradient(180deg, var(--panel), var(--bg)); border-top: 1px solid var(--line); }
+  .contact .mail { display: inline-block; font-size: clamp(20px, 5vw, 32px); font-weight: 800; letter-spacing: -0.02em; margin: 6px 0 22px; word-break: break-all; }
+  .socials { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 22px; }
+  .socials a { text-decoration: none; border: 1px solid var(--line); padding: 9px 16px; border-radius: 999px; font-size: 15px; color: var(--muted); }
+  footer { color: var(--muted); font-size: 13px; text-align: center; padding: 26px 0 40px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">SLIMMUH</a>
+    <div class="links">
+      <a href="#results">Results</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a class="btn-sm" href="mailto:typeslimmuh@gmail.com?subject=UGC%20inquiry">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">UGC creator · car care &amp; automotive</p>
+      <h1><span>Slimmuh</span></h1>
+      <p class="tag">Cinematic ads for car brands that people actually watch to the end.</p>
+      <p class="sub">I'm Niko. I script, shoot and edit everything myself around my Lunar Silver Integra Type S, and I test hooks like an ad buyer. Honest, funny, detail-obsessed.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:typeslimmuh@gmail.com?subject=UGC%20inquiry">Work with me</a>
+        <a class="btn ghost" href="#results">See results</a>
+      </div>
+    </div>
+    <div class="photo"><img src="hero.jpg" alt="Slimmuh standing next to his Lunar Silver Acura Integra Type S"></div>
+  </div>
+</header>
+
+<section style="padding-top: 24px">
+  <div class="wrap stats">
+    <div class="stat"><b>4.75M+</b><span>views on my top posts</span></div>
+    <div class="stat"><b>15</b><span>videos over 100K views</span></div>
+    <div class="stat"><b>87%</b><span>average viewed, best Short</span></div>
+    <div class="stat"><b>10.2%</b><span>click-through on YouTube Shorts</span></div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <p class="kicker">Results</p>
+    <h2>Proof it holds attention</h2>
+    <p class="lead">Three of my own videos, with the numbers that matter when you're paying for attention: watch time, hook performance and reach.</p>
+
+    <article class="case">
+      <div>
+        <p class="big">4.7x</p>
+        <h3>Hook test: same video, two hooks</h3>
+        <p>I ran two opening lines on my Type S vs BMW M2 video as Instagram trial reels, then posted the winner everywhere.</p>
+        <ul>
+          <li><strong>~19K vs ~4K</strong> views, winning hook vs losing hook</li>
+          <li><strong>140K+</strong> views across TikTok, Instagram and YouTube</li>
+          <li>Every ad I make comes with <strong>3 hook versions</strong> for you to test the same way</li>
+        </ul>
+      </div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/AKZoJ5ieVaA?rel=0" title="Integra Type S vs BMW M2" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    </article>
+
+    <article class="case">
+      <div>
+        <p class="big">87%</p>
+        <h3>A product demo people watched to the end</h3>
+        <p>Cleaning my stock exhaust tips with Mothers metal polish: problem, process, before and after in 37 seconds.</p>
+        <ul>
+          <li><strong>87% average viewed</strong> on YouTube Shorts</li>
+          <li><strong>56K</strong> views across TikTok, Instagram and YouTube</li>
+          <li>Closest to a car-care ad: the product is on screen the whole way</li>
+        </ul>
+      </div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/NhhPznFI3Pc?rel=0" title="Integra Type S exhaust tips cleaning" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    </article>
+
+    <article class="case">
+      <div>
+        <p class="big">133K</p>
+        <h3>Product rundown: every mod on my car</h3>
+        <p>Every part on the build, cheapest to most expensive, with what each one costs and does.</p>
+        <ul>
+          <li><strong>133K views</strong> across 3 platforms in under 2 weeks</li>
+          <li><strong>70% average viewed</strong> on an 83-second Short</li>
+          <li>Led to a collab post with <strong>H&amp;R Springs</strong></li>
+        </ul>
+      </div>
+      <div class="video"><iframe src="https://www.youtube.com/embed/32PBTmjBKmE?rel=0" title="Every mod on my Acura Integra Type S" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    </article>
+  </div>
+</section>
+
+<section id="work" style="padding-top: 8px">
+  <div class="wrap">
+    <p class="kicker">More work</p>
+    <h2>Storytelling and cinematic edits</h2>
+    <p class="lead">Talking-to-camera when a product needs explaining, beat-synced cinematic when it needs to look expensive.</p>
+    <div class="work">
+      <figure>
+        <div class="video"><iframe src="https://www.youtube.com/embed/Ruh0DzUBv7A?rel=0" title="The Type S pops and bangs because of a Ford" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <figcaption><b>Why my Type S pops and bangs</b><span>98K views across 3 platforms</span>
+          <div class="tags"><i>Storytelling</i><i>Talking</i><i>Organic</i></div></figcaption>
+      </figure>
+      <figure>
+        <div class="video"><iframe src="https://www.tiktok.com/player/v1/7437261552123694367?description=0&music_info=0&rel=0" title="Integra Type S cinematic edit" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <figcaption><b>Integra Type S cinematic edit</b><span>625.8K views on TikTok</span>
+          <div class="tags"><i>Cinematic</i><i>Beat-synced</i><i>Organic</i></div></figcaption>
+      </figure>
+      <figure>
+        <div class="video"><iframe src="https://www.tiktok.com/player/v1/7504921537473203502?description=0&music_info=0&rel=0" title="Same thing, different body" loading="lazy" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+        <figcaption><b>Same thing, different body</b><span>491K views on TikTok</span>
+          <div class="tags"><i>Cinematic</i><i>Comparison</i><i>Organic</i></div></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap two">
+    <div class="card">
+      <p class="kicker">Services</p>
+      <h3>What I make for brands</h3>
+      <ul class="list">
+        <li><div><b>Cinematic product ads</b><span>Beat-synced, no talking, your product as the hero shot.</span></div></li>
+        <li><div><b>Talking demos and before/afters</b><span>Problem, demo, result, in my own voice. Built for paid social.</span></div></li>
+        <li><div><b>3 hooks with every ad</b><span>Three opening versions so you can test what stops the scroll.</span></div></li>
+        <li><div><b>Raw footage and B-roll packs</b><span>Shot on DJI Osmo Pocket 3 (D-Log M) and iPhone.</span></div></li>
+        <li><div><b>Usage and whitelisting</b><span>Quoted per project, by platform and length of run.</span></div></li>
+      </ul>
+      <p class="note">Rates depend on the project. Email me what you need and I'll send a quote.</p>
+    </div>
+    <div class="card">
+      <p class="kicker">Audience</p>
+      <h3>Who watches</h3>
+      <div class="aud">
+        <div><b>93%</b><span>men</span></div>
+        <div><b>86%</b><span>aged 18–34</span></div>
+        <div><b>94%</b><span>of views from non-followers</span></div>
+        <div><b>81%</b><span>US, plus 13% Canada</span></div>
+      </div>
+      <ul class="list">
+        <li><div><b>Featured by @acura</b><span>On Acura's Instagram.</span></div></li>
+        <li><div><b>Collab with @hrsprings_na</b><span>H&amp;R Springs, on Instagram.</span></div></li>
+      </ul>
+      <p class="note">Audience from TikTok analytics, October 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="kicker">Let's work</p>
+    <h2>Selling to car people?</h2>
+    <p class="lead" style="margin: 0 auto 6px">Tell me the product and where the ad will run. I'll reply with ideas and a quote.</p>
+    <a class="mail" href="mailto:typeslimmuh@gmail.com?subject=UGC%20inquiry">typeslimmuh@gmail.com</a>
+    <div><a class="btn primary" href="mailto:typeslimmuh@gmail.com?subject=UGC%20inquiry">Email me</a></div>
+    <div class="socials">
+      <a href="https://www.tiktok.com/@slimmuh" target="_blank" rel="noopener">TikTok @slimmuh</a>
+      <a href="https://www.instagram.com/slimmuh/" target="_blank" rel="noopener">Instagram @slimmuh</a>
+      <a href="https://www.youtube.com/@slimmuh" target="_blank" rel="noopener">YouTube @slimmuh</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Slimmuh</footer>
+
+</body>
+</html>
